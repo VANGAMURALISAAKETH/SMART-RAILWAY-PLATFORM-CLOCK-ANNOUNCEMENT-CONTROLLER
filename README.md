@@ -535,3 +535,7 @@ The project provides practical experience in Embedded C, ARM7 microcontroller pr
 👩‍💻 Project Developed Using
 
 LPC2148 ARM7TDMI-S • Embedded C • Keil µVision • Proteus • RTC • LCD • Keypad • LEDs • Buzzer • External Interrupt
+
+## Author
+- Vangara Murali Saaketh
+- Embedded Systems | Firmware Development
